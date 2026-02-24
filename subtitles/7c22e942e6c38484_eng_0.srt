@@ -1,0 +1,120 @@
+1
+00:02:05,500 --> 00:02:06,625
+Cleric
+
+2
+00:02:06,625 --> 00:02:09,750
+Cleric
+Surviving Another World
+
+3
+00:02:09,750 --> 00:02:09,833
+Surviving Another World
+
+4
+00:03:33,958 --> 00:03:39,208
+Journey
+
+5
+00:06:22,625 --> 00:06:25,041
+The Whirlwind
+
+6
+00:08:50,541 --> 00:08:52,250
+Rank E
+
+7
+00:08:52,250 --> 00:08:52,750
+Rank E
+
+8
+00:08:53,500 --> 00:08:55,250
+Tricks
+
+9
+00:08:55,250 --> 00:08:57,125
+Rank C
+Tricks
+
+10
+00:08:57,125 --> 00:08:57,750
+Tricks
+
+11
+00:09:31,833 --> 00:09:37,708
+Maso-zombie
+
+12
+00:10:38,500 --> 00:10:41,666
+Six Months Later
+
+13
+00:18:16,041 --> 00:18:19,000
+Tear Ducts Destroyed
+
+14
+00:21:32,500 --> 00:21:35,458
+Name: Luciel
+Job: Healer IV
+Age: 17
+Level: 1
+HP: 420
+MP: 160
+Magical Affinity: Holy
+
+15
+00:21:35,458 --> 00:21:40,666
+Skills
+Assess Mastery I
+Monster Luck I
+Martial Arts V
+Magic Handling VII
+Magic Control VII
+Holy Magic Affinity VII
+Meditation V
+Focus VI
+Strength Recovery IV
+Magic Recovery VI
+Life Recovery V
+Throwing III
+Butchery II
+Detect Danger IV
+Ambulation II
+Parallel Thinking I
+Swordsmanship
+Shields I
+Spears I
+Archery I
+Short Incantation III
+Skip Incantation I
+
+16
+00:21:44,375 --> 00:21:48,833
+Poison Resist VI
+Paralysis Resist VI
+Petrify Resist VI
+Sleep Resist VI
+Charm Resist II
+Curse Resist VI
+Enfeeble Resist VI
+Silence Resist VI
+Disease Resist VI
+Shock Resist II
+
+17
+00:22:16,083 --> 00:22:20,041
+Titles
+Shaper of Destiny
+(All Stats +10)
+Protection of the God of Fate
+(SP Acquisition Rate Up)
+Adventurer's Guild Rank E
+
+18
+00:22:25,541 --> 00:22:30,000
+Healers' Guild Rank A
+
+19
+00:24:11,208 --> 00:24:15,083
+Shurule
+

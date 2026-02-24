@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] The Great Cleric S01E06 1080p x265 10bit AMZN WEB-DL Multi Audio DDP2.0 ESub
+
+Language: eng
+Title: Forced
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/5c27d7094577d4b4de4ea2df0116a35c.srt
+Filename: 7c22e942e6c38484_eng_0.srt
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Subtitle 2
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/c9f0a4727345ae73c8b90df8366550bd.srt
+Filename: de143e924152326b_eng_1.srt
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: SDH
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/d495e2b5b06c270f30bd235432bea8f0.srt
+Filename: fffc7c0406730aa6_eng_2.srt
+
+--------------------------------------------------------------------------------
+
